@@ -30,7 +30,7 @@ Displays country flags next to names, like on /pol/, /bant/ etc. By editing FLAG
 ## mod_csrf_prevent
 Prevents cross site request forgery attacks. **Included by default.**
 ## mod_exif
-Displays image EXIF data by clicking a button next to any image.
+Displays image EXIF data by clicking a button next to any image. Additionally, if chosen, can add an Imgops and iqdb button.
 ## mod_janitor
 Allows janitors to warn users.
 ## mod_pm
@@ -38,7 +38,7 @@ Adds a tripcode based messaging system. TODO explain
 ## mod_pushpost
 Legacy unused Pixmicat module for editing posts, both for users and moderators. Not broken but likely janky. Not fully translated.
 ## mod_readonly
-Unused/outdated.
+Makes the board "read-only": Only mods/admins can post. Configurable.
 ## mod_recaptcha_v2
 Adds Google's ReCAPTCHA v2 as verification.
 ## mod_rss
