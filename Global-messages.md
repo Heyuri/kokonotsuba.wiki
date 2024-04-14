@@ -1,4 +1,4 @@
-Go to kokoimg.tpl and kokoimgreply.tpl template files. Around line 120, change where it says _/path/to/globalmsg.txt_ to the path where your global message file is.
+Go to kokoimg.tpl and kokoimgreply.tpl template files. Around line 115, change where it says _/path/to/globalmsg.txt_ to the path where your global message file is.
 
 Here is the format of globalmsg.txt:
 `<b class="globalmsg"><font size="4">Global message goes here</font><br></b><hr size="1">`
