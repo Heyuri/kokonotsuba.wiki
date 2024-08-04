@@ -1,5 +1,0 @@
-If you want the Switch form position button look like on Heyuri,
-
-Go to koko.js and change _'<span id="formfuncs"><a href="javascript:kkjs.form_switch();">Switch form position</a></span>');_ to _'<span id="formfuncs"></span>');_
-
-Then go to addinfo.html (or whatever you named your addinfo file to), and add there _<li><a style="color:#800043" href="javascript:kkjs.form_switch();">Switch Form Position</a></li>_
